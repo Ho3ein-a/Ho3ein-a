@@ -32,7 +32,10 @@ I build practical web applications, with an interest in clean UI, useful APIs, a
 
 ![Issue and pull request comments in 2026: 0](https://img.shields.io/badge/Issue%20%26%20PR%20comments%20in%202026-0-6C63FF?style=for-the-badge)
 
-![Ho3ein's GitHub stats](https://github-readme-stats.vercel.app/api?username=Ho3ein-a&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
+![Commits in 2025: 7](https://img.shields.io/badge/Commits%20in%202025-7-6C63FF?style=for-the-badge)
+![Commits in 2026: 17](https://img.shields.io/badge/Commits%20in%202026-17-6C63FF?style=for-the-badge)
+
+![Ho3ein's GitHub stats](https://github-readme-stats.vercel.app/api?username=Ho3ein-a&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&hide=contribs)
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Ho3ein-a&layout=compact&theme=tokyonight&hide_border=true)
 
