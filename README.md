@@ -2,7 +2,7 @@
 
 # Hi, I'm Ho3ein 👋
 
-**Full-stack Developer** · **Node.js** · **JavaScript**
+**Full-stack Developer** · **React** · **TypeScript** · **Node.js**
 
 I build practical web applications, with an interest in clean UI, useful APIs, and real-world problem solving.
 
@@ -11,24 +11,26 @@ I build practical web applications, with an interest in clean UI, useful APIs, a
 
 </div>
 
-## 🚀 Featured Projects
+## 🚀 Current Project
 
 | Project | What it is | Stack |
 |---|---|---|
-| [**WarmNon**](https://github.com/Ho3ein-a/WarmNon) | Bread pre-order platform for next-day delivery | EJS, Node.js, Express, MongoDB |
-| [**Library**](https://github.com/Ho3ein-a/Library) | Library cataloging, ordering, and purchase management | EJS, Node.js, Express, MongoDB |
+| **Daroonagar** *(private)* | Clinical decision support system for detecting drug interactions | React, TypeScript, Node.js, Express, MongoDB |
 
 ## 🛠️ Tech Stack
 
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
 
 ## 📊 GitHub Overview
 
 <div align="center">
+
+![Issue and pull request comments in 2026: 0](https://img.shields.io/badge/Issue%20%26%20PR%20comments%20in%202026-0-6C63FF?style=for-the-badge)
 
 ![Ho3ein's GitHub stats](https://github-readme-stats.vercel.app/api?username=Ho3ein-a&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
 
