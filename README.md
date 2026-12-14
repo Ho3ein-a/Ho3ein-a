@@ -35,9 +35,7 @@ I build practical web applications, with an interest in clean UI, useful APIs, a
 ![Commits in 2025: 7](https://img.shields.io/badge/Commits%20in%202025-7-6C63FF?style=for-the-badge)
 ![Commits in 2026: 17](https://img.shields.io/badge/Commits%20in%202026-17-6C63FF?style=for-the-badge)
 
-![Ho3ein's GitHub stats](https://github-readme-stats.vercel.app/api?username=Ho3ein-a&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&hide=contribs)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Ho3ein-a&layout=compact&theme=tokyonight&hide_border=true)
+![Most Used Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Ho3ein-a&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&cache_seconds=86400)
 
 </div>
 
