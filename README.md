@@ -1,49 +1,61 @@
 <div align="center">
 
-# Hi, I'm Ho3ein 👋
+# Hey, I'm Ho3ein 👋
 
-**Full-stack Developer** · **React** · **TypeScript** · **Node.js**
+### Full-stack developer building practical web experiences
 
-I build practical web applications, with an interest in clean UI, useful APIs, and real-world problem solving.
+I work across the stack, from polished interfaces to reliable APIs. I enjoy turning real-world problems into useful, maintainable products.
 
-[![GitHub followers](https://img.shields.io/github/followers/Ho3ein-a?style=for-the-badge&logo=github)](https://github.com/Ho3ein-a)
-[![Profile views](https://komarev.com/ghpvc/?username=Ho3ein-a&style=for-the-badge&color=6C63FF)](https://github.com/Ho3ein-a)
+[![GitHub followers](https://img.shields.io/github/followers/Ho3ein-a?label=Followers&style=flat-square&logo=github)](https://github.com/Ho3ein-a)
+[![Profile views](https://komarev.com/ghpvc/?username=Ho3ein-a&style=flat-square&color=6C63FF)](https://github.com/Ho3ein-a)
 
 </div>
 
-## 🚀 Current Project
+---
 
-| Project | What it is | Stack |
-|---|---|---|
-| **Daroonagar** *(private)* | Clinical decision support system for detecting drug interactions | React, TypeScript, Node.js, Express, MongoDB |
+## About me
 
-## 🛠️ Tech Stack
+- Building a clinical decision support system for drug interaction detection
+- Interested in full-stack development, clean UI, and practical software
+- Open to collaborating on useful web and backend projects
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![HTML](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+## Featured projects
 
-## 📊 GitHub Overview
+| Project | Description | Tech |
+| --- | --- | --- |
+| [WarmNon](https://github.com/Ho3ein-a/WarmNon) | Next-day bread ordering platform | React, Node.js, Express, MongoDB |
+| [Library](https://github.com/Ho3ein-a/Library) | Library management and book-ordering system | EJS, JavaScript |
+
+## Tech I use
 
 <div align="center">
 
-![Issue and pull request comments in 2026: 0](https://img.shields.io/badge/Issue%20%26%20PR%20comments%20in%202026-0-6C63FF?style=for-the-badge)
-
-![Commits in 2025: 7](https://img.shields.io/badge/Commits%20in%202025-7-6C63FF?style=for-the-badge)
-![Commits in 2026: 17](https://img.shields.io/badge/Commits%20in%202026-17-6C63FF?style=for-the-badge)
-
-![Most Used Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Ho3ein-a&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&hide=ejs)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 
 </div>
 
-## 🤝 Let's Connect
+## GitHub
 
-Open to collaboration on useful web applications and backend projects.
+<div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-Ho3ein--a-181717?style=for-the-badge&logo=github)](https://github.com/Ho3ein-a)
+![Ho3ein's GitHub stats](https://github-readme-stats.vercel.app/api?username=Ho3ein-a&show_icons=true&hide_border=true&theme=tokyonight)
+
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Ho3ein-a&layout=compact&hide_border=true&theme=tokyonight&langs_count=6)
+
+</div>
+
+<div align="center">
+
+### Let's build something useful together.
+
+[Explore my repositories](https://github.com/Ho3ein-a?tab=repositories)
+
+</div>
