@@ -24,6 +24,7 @@ I work across the stack, from polished interfaces to reliable APIs. I enjoy turn
 | Project | Description | Tech |
 | --- | --- | --- |
 | [WarmNon](https://github.com/Ho3ein-a/WarmNon) | Next-day bread ordering platform | React, Node.js, Express, MongoDB |
+| Daroonagar | Clinical decision support system for drug interaction detection | CDSS |
 | [Library](https://github.com/Ho3ein-a/Library) | Library management and book-ordering system | EJS, JavaScript |
 
 ## Tech I use
